@@ -40,9 +40,19 @@ vorn holen statt ein zweites mit derselben Kennung anzulegen. Das Rad behält
 seinen Rahmen samt `.window-content` und die Kennung
 `#ninjos-player-wheel-display`, weil das CSS darauf zielt.
 
+**ApplicationV2 bringt eigene Regeln für Bedienelemente mit.** Beim ersten
+Test in Foundry (22.11.2026) standen die Knöpfe untereinander, weil V2 jedem
+`button` `display: flex` gibt, und in den Spielereinstellungen wuchs jedes
+`label.checkbox` mit, bis vom Namen ein Drittel blieb. Seitdem setzt
+`styles/module.css` die Knopfzeilen ausdrücklich als Flex-Zeilen und gibt
+dem Namensfeld den Rest. Wer etwas am Aussehen ändert, prüft es in Foundry,
+nicht nur im Quelltext.
+
 **Noch offen:** die Inline-Styles in `templates/config.hbs` und
 `templates/control.hbs` nach `styles/module.css` ziehen. Die aus `wheel.js`
-sind seit 14.2611.1 die Klasse `winner-overlay-sofort`.
+sind seit 14.2611.1 die Klasse `winner-overlay-sofort`. Nur zusammen mit einem
+Blick in Foundry: Inline-Styles schlagen jede Regel aus Foundrys V2-Stil, eine
+Klasse tut das nicht, und genau dort kippt sonst die Darstellung.
 
 **`common-display`** am Rad-Fenster ist eine Kopplung an Monk's Common Display.
 Sie ist nirgends dokumentiert und niemand weiß mehr, ob sie noch gebraucht wird.
