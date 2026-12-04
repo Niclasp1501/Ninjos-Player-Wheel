@@ -1,9 +1,12 @@
 # Changelog
 
-## [Unreleased] - English and German only
+## [14.2612.1] - English and German only
 
 ### Removed
-- **French, Spanish, Brazilian Portuguese, Italian, Polish, Russian, Czech and Dutch.** These translations were made with the help of AI, and Foundry's AI policy asks that every translation be reviewed by a fluent speaker. That can only be promised for English and German, so the other eight languages are gone for now. Players who used one of them now see the wheel in English. If one of these is your native language and you would like it back, open an issue or get in touch on Discord: once you have checked the translation, it returns.
+- **French, Spanish, Brazilian Portuguese, Italian, Polish, Russian, Czech and Dutch.** These translations were made with the help of AI, and Foundry's AI policy asks that every translation be reviewed by a fluent speaker. That can only be promised for English and German, so the other eight languages are gone for now. Players who used one of them now see the wheel in English. The eight files are kept on the branch `translations-unreviewed`. If one of these is your language, check its file there and get in touch through an issue or a pull request, or on Discord with n1nj0: once it has been reviewed, it returns.
+
+### Changed
+- The Patreon line in the welcome window now reads: "The core modules are free and stay free. On Patreon you support my work and get the premium modules with great extras on top." The old line said the modules are free, which left out that there are premium modules.
 
 ## [14.2611.1] - Every window on ApplicationV2
 

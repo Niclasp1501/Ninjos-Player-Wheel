@@ -88,13 +88,15 @@ you play in Foundry. It speaks English and German.
 ### Other languages
 
 Until version 14.2611.1 the wheel also came in French, Spanish, Brazilian Portuguese, Italian,
-Polish, Russian, Czech and Dutch. Those translations were made with the help of AI, and Foundry's
-rules ask that every translation be checked by someone who speaks the language fluently. I can
-only do that for English and German, so the other eight languages have been removed for now.
+Polish, Russian, Czech and Dutch. These translations were made with the help of AI. Under
+[Foundry's AI policy](https://foundryvtt.com/article/ai-policy) (section 4.1), a translation has to be reviewed by
+someone who speaks the language fluently before it is shipped. I can only do that for English and
+German, so the other eight languages now live on the branch
+[`translations-unreviewed`](https://github.com/Niclasp1501/Ninjos-Player-Wheel/tree/translations-unreviewed).
 
-If one of them is your native language and you would like the wheel in it, please get in touch,
-in an [issue](https://github.com/Niclasp1501/Ninjos-Player-Wheel/issues) or on Discord. Once you
-have checked the translation, your language comes back.
+If one of them is your language and you would like to help, check its file on that branch and get
+in touch through an [issue](https://github.com/Niclasp1501/Ninjos-Player-Wheel/issues) or a pull request, or on
+Discord with n1nj0. After that, your language comes back.
 
 ---
 
@@ -181,21 +183,23 @@ das du in Foundry spielst. Es spricht Deutsch und Englisch.
 
 Bis zur Version 14.2611.1 gab es das Rad auch auf Französisch, Spanisch, brasilianischem
 Portugiesisch, Italienisch, Polnisch, Russisch, Tschechisch und Niederländisch. Diese Übersetzungen
-sind mit Hilfe von KI entstanden, und nach Foundrys Regeln muss jede Übersetzung von jemandem
-geprüft sein, der die Sprache fließend spricht. Das kann ich nur für Deutsch und Englisch, deshalb
-sind die anderen acht Sprachen vorerst entfernt.
+sind mit Hilfe von KI entstanden. Nach [Foundrys KI-Richtlinie](https://foundryvtt.com/article/ai-policy)
+(Abschnitt 4.1) muss eine Übersetzung vor der Auslieferung von jemandem geprüft sein, der die
+Sprache fließend spricht. Das kann ich nur für Deutsch und Englisch, deshalb liegen die anderen
+acht Sprachen jetzt auf dem Zweig
+[`translations-unreviewed`](https://github.com/Niclasp1501/Ninjos-Player-Wheel/tree/translations-unreviewed).
 
-Wenn eine davon deine Muttersprache ist und du das Rad gern in ihr hättest, melde dich bei mir,
-in einem [Issue](https://github.com/Niclasp1501/Ninjos-Player-Wheel/issues) oder auf Discord.
-Sobald du die Übersetzung geprüft hast, kommt deine Sprache zurück.
+Wenn eine davon deine Sprache ist und du helfen möchtest, prüf ihre Datei auf diesem Zweig und
+melde dich per [Issue](https://github.com/Niclasp1501/Ninjos-Player-Wheel/issues) oder Pull Request, oder auf
+Discord bei n1nj0. Danach kommt deine Sprache zurück.
 
 ---
 
 ## Support / Unterstützen
 
-The modules are free and stay free. If they help your group, you can support my work on [Patreon](https://www.patreon.com/ninjosforge) and get premium add-ons in return. What you get there is on the [premium page of Ninjo's Forge](https://ninjos-forge.web.app/en/premium).
+The core modules are free and stay free. On [Patreon](https://www.patreon.com/ninjosforge) you support my work and get the premium modules with great extras on top. What you get there is on the [premium page of Ninjo's Forge](https://ninjos-forge.web.app/en/premium).
 
-Die Module sind kostenlos und bleiben es. Wenn sie deiner Runde helfen, kannst du meine Arbeit auf [Patreon](https://www.patreon.com/ninjosforge) unterstützen und bekommst Premium-Erweiterungen dazu. Was es dort gibt, steht auf der [Premium-Seite der Forge](https://ninjos-forge.web.app/premium).
+Die Grundmodule sind kostenlos und bleiben es. Auf [Patreon](https://www.patreon.com/ninjosforge) unterstützt du meine Arbeit und bekommst die Premium-Module mit tollen Erweiterungen dazu. Was es dort gibt, steht auf der [Premium-Seite der Forge](https://ninjos-forge.web.app/premium).
 
 Thank you to the [Legends](https://ninjos-forge.web.app/en/legends) who support these modules on Patreon at the highest tier: **AaronShep**.
 
