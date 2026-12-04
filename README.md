@@ -83,8 +83,18 @@ You can also use this manifest URL:
 `https://github.com/Niclasp1501/Ninjos-Player-Wheel/releases/latest/download/module.json`
 
 You need Foundry VTT v13 or v14. The wheel isn't tied to any game system and works with whatever
-you play in Foundry. It speaks English, German, French, Spanish, Brazilian Portuguese, Italian,
-Polish, Russian, Czech and Dutch.
+you play in Foundry. It speaks English and German.
+
+### Other languages
+
+Until version 14.2611.1 the wheel also came in French, Spanish, Brazilian Portuguese, Italian,
+Polish, Russian, Czech and Dutch. Those translations were made with the help of AI, and Foundry's
+rules ask that every translation be checked by someone who speaks the language fluently. I can
+only do that for English and German, so the other eight languages have been removed for now.
+
+If one of them is your native language and you would like the wheel in it, please get in touch,
+in an [issue](https://github.com/Niclasp1501/Ninjos-Player-Wheel/issues) or on Discord. Once you
+have checked the translation, your language comes back.
 
 ---
 
@@ -165,8 +175,19 @@ Du kannst auch diese Manifest-Adresse verwenden:
 `https://github.com/Niclasp1501/Ninjos-Player-Wheel/releases/latest/download/module.json`
 
 Du brauchst Foundry VTT v13 oder v14. Das Rad hängt an keinem Spielsystem und läuft mit jedem,
-das du in Foundry spielst. Es spricht Deutsch, Englisch, Französisch, Spanisch, brasilianisches
-Portugiesisch, Italienisch, Polnisch, Russisch, Tschechisch und Niederländisch.
+das du in Foundry spielst. Es spricht Deutsch und Englisch.
+
+### Weitere Sprachen
+
+Bis zur Version 14.2611.1 gab es das Rad auch auf Französisch, Spanisch, brasilianischem
+Portugiesisch, Italienisch, Polnisch, Russisch, Tschechisch und Niederländisch. Diese Übersetzungen
+sind mit Hilfe von KI entstanden, und nach Foundrys Regeln muss jede Übersetzung von jemandem
+geprüft sein, der die Sprache fließend spricht. Das kann ich nur für Deutsch und Englisch, deshalb
+sind die anderen acht Sprachen vorerst entfernt.
+
+Wenn eine davon deine Muttersprache ist und du das Rad gern in ihr hättest, melde dich bei mir,
+in einem [Issue](https://github.com/Niclasp1501/Ninjos-Player-Wheel/issues) oder auf Discord.
+Sobald du die Übersetzung geprüft hast, kommt deine Sprache zurück.
 
 ---
 

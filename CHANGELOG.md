@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] - English and German only
+
+### Removed
+- **French, Spanish, Brazilian Portuguese, Italian, Polish, Russian, Czech and Dutch.** These translations were made with the help of AI, and Foundry's AI policy asks that every translation be reviewed by a fluent speaker. That can only be promised for English and German, so the other eight languages are gone for now. Players who used one of them now see the wheel in English. If one of these is your native language and you would like it back, open an issue or get in touch on Discord: once you have checked the translation, it returns.
+
 ## [14.2611.1] - Every window on ApplicationV2
 
 ### Changed
